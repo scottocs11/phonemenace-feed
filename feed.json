@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-30",
+  "templates": [
+    {
+      "id": "core.disaster",
+      "entries": [
+        {
+          "text": "a swarm of unsolicited podcast recommendations"
+        },
+        {
+          "text": "a goose with a lawyer"
+        },
+        {
+          "text": "a reply-all email chain"
+        },
+        {
+          "text": "a pigeon with a podcast"
+        },
+        {
+          "text": "a surprise software update"
+        }
+      ]
+    },
+    {
+      "id": "react.houseguest.onRepair",
+      "entries": [
+        {
+          "text": "[NAME] helped rebuild [THING]. He mostly held the ladder."
+        }
+      ]
+    },
+    {
+      "id": "houseguest.greeting",
+      "entries": [
+        {
+          "text": "\"Oh good, the Menace. I was just [DOING] in peace.\""
+        }
+      ]
+    },
+    {
+      "id": "news.classified",
+      "entries": [
+        {
+          "text": "LOST: three hours. Last seen in a video about other videos."
+        },
+        {
+          "text": "FREE TO GOOD HOME: one (1) charging cable, slightly chewed by the goose."
+        }
+      ]
+    },
+    {
+      "id": "news.weather",
+      "entries": [
+        {
+          "text": "Forecast: patchy screen glare, clearing by evening."
+        }
+      ]
+    },
+    {
+      "id": "core.tired",
+      "entries": [
+        {
+          "text": "The Menace has hit its daily limit. It's in the hammock now."
+        }
+      ]
+    },
+    {
+      "id": "main.superhero.strike",
+      "entries": [
+        {
+          "text": "[NAME] puts on the cape, takes it off again. \"Not worth it for [DISASTER].\""
+        },
+        {
+          "text": "[NAME] tells everyone they used to fight things much bigger than [DISASTER]. Nobody asked."
+        }
+      ]
+    },
+    {
+      "id": "main.superhero.promoted",
+      "entries": [
+        {
+          "text": "[NAME] is now [TITLE]. Gives a speech. Cape gets caught in the door."
+        },
+        {
+          "text": "[TOWN] names [NAME] [TITLE]. [NAME] says it's not about the title. It's a little bit about the title."
+        }
+      ]
+    },
+    {
+      "id": "news.column.superhero",
+      "entries": [
+        {
+          "text": "[MAIN_NAME] writes: \"In my day, villains had the decency to be outside. Now it's a rectangle.\""
+        }
+      ]
+    }
+  ],
+  "data": {
+    "ghostTown.buildings": [
+      "the karaoke bar",
+      "the goose sanctuary"
+    ],
+    "houseguest.hobbies": [
+      {
+        "key": "beekeeping",
+        "doing": "keeping bees",
+        "done": "Keeps bees (3 bees)",
+        "minutes": 200
+      }
+    ],
+    "main.types": [
+      {
+        "id": "superhero",
+        "label": "The Retired Superhero",
+        "blurb": "Saved the world once. Now mostly saves parking spots. Still has the cape.",
+        "art": "official",
+        "names": [
+          "Captain Tuesday",
+          "The Beige Lantern",
+          "Doctor Nap",
+          "Ms. Adequate"
+        ],
+        "titles": [
+          "Street Defender (Retired)",
+          "Neighborhood Guardian (Semi-Retired)",
+          "Mayor and Part-Time Hero",
+          "Protector of the City (Back Pain)",
+          "Governor of Justice",
+          "National Hero (Mostly Naps)",
+          "Defender of Earth (One Last Time)"
+        ]
+      }
+    ]
+  },
+  "names": {
+    "town": [
+      "Mute Hollow"
+    ],
+    "houseguest": [
+      "Reginald Sofa"
+    ]
+  },
+  "reactions": [
+    {
+      "id": "houseguest-on-repair",
+      "on": {
+        "kind": "repaired",
+        "characterId": "ghostTown"
+      },
+      "reactor": "houseguest",
+      "chance": 0.5,
+      "pool": "react.houseguest.onRepair"
+    }
+  ],
+  "events": [
+    {
+      "id": "grand-opening",
+      "title": "Grand Opening Week",
+      "description": "The joke feed is live. The village celebrates with a ribbon nobody is allowed to cut.",
+      "repeatsYearly": false,
+      "start": "2026-11-30",
+      "end": "2026-12-07",
+      "visitor": {
+        "id": "reporter",
+        "name": "A visiting reporter",
+        "arrivalLine": "A reporter from out of town arrives in [TOWN] to cover the Menace. Brought a notepad. Left the phone at home."
+      },
+      "challenge": {
+        "id": "opening-hours",
+        "description": "Stay off the phone for 5 hours during Grand Opening Week.",
+        "goalGoodMinutes": 300,
+        "reward": {
+          "key": "golden-scissors",
+          "name": "Golden ribbon scissors"
+        }
+      },
+      "templates": [
+        {
+          "id": "event.grand-opening.start",
+          "entries": [
+            {
+              "text": "GRAND OPENING WEEK IN [TOWN]. THE RIBBON IS GUARDED BY A GOOSE."
+            }
+          ]
+        },
+        {
+          "id": "core.disaster",
+          "entries": [
+            {
+              "text": "a marching band that only knows one song"
+            },
+            {
+              "text": "a confetti cannon pointed the wrong way"
+            }
+          ]
+        },
+        {
+          "id": "news.classified",
+          "entries": [
+            {
+              "text": "FOR HIRE: professional ribbon cutter. Owns scissors. Does not own a phone."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "characterActivations": []
+}
